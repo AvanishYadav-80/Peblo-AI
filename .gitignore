@@ -1,0 +1,18 @@
+# Environment variables (Secrets)
+.env
+
+# Database
+peblo.db
+
+# Dynamic content/uploads
+uploads/
+*.mp3
+
+# Python temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
